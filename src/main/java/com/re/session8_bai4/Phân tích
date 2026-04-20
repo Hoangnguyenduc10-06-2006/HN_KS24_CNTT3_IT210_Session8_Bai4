@@ -1,0 +1,26 @@
+Input:
+
+Chức năng “Đổi mật khẩu” nhận 2 trường:
+
+password (mật khẩu mới)
+confirmPassword (xác nhận lại mật khẩu)
+
+Các trường hợp có thể xảy ra:
+
+Hai giá trị giống nhau → hợp lệ
+Hai giá trị khác nhau → không hợp lệ
+Một trong hai giá trị là null → không hợp lệ
+Output:
+Nếu hợp lệ:
+Cho phép đổi mật khẩu
+Nếu không hợp lệ:
+Trả về lỗi validation (ví dụ: “Mật khẩu xác nhận không khớp”
+
+
+ Tiêu chí	                        If-else (Controller/Service)	                Custom Class-Level Validation
+ Boilerplate code	                Nhiều, lặp lại	                                Ít, viết 1 lần
+ Tái sử dụng	                    Kém	                                            Cao
+ Clean Code	                        Kém	                                            Tốt
+ Separation of Concerns	            Vi phạm	                                        Tuân thủ
+ Dễ bảo trì	                        Khó	                                            Dễ
+ Tính mở rộng	                    Kém	                                            Tốt
